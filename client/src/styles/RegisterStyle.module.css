@@ -1,0 +1,116 @@
+.main_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #f0f2f5; /* light neutral background */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+}
+
+.options {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.options button {
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.options .login_butn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.options button:hover {
+  background-color: #f3f4f6;
+  border-color: #9ca3af;
+}
+.options .login_butn:hover {
+  background-color: #4caf50;
+  opacity: 0.8;
+}
+
+.form {
+  background-color: #ffffff; /* white card */
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  width: 360px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+  font-weight: 500;
+  font-size: 14px;
+  color: #333;
+  position: relative;
+}
+
+input {
+  padding: 12px 45px 12px 12px; /* padding-right for show/hide button */
+  margin-top: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: #4f46e5; /* soft purple accent */
+  box-shadow: 0 0 6px rgba(79, 70, 229, 0.3);
+  outline: none;
+}
+
+button[type="button"] {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4f46e5;
+  transition: color 0.2s;
+}
+
+button[type="button"]:hover {
+  color: #3730a3;
+}
+
+button[type="submit"] {
+  padding: 12px;
+  font-size: 16px;
+  background-color: #4f46e5; /* purple accent */
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #3730a3;
+}
+
+.error_msg {
+  margin-top: 12px;
+  font-size: 13px;
+  color: red; /* red error */
+  text-align: center;
+}

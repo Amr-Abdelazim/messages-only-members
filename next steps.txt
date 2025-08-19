@@ -1,0 +1,28 @@
+* handle authValidation
+ * password and re-passowrd must equal 
+ * email must be valid and length less than 50 
+ * fname and lname less than 50 char 
+ * password must be at least of length 8 
+ 
+
+* handle login in client side
+ * make form with 2 fields (email , password)
+ * handle submit by sending a request to /api/login
+ * handle errors by show it in UI
+ * navigate to home page
+
+* implement home page in client side
+ * make nav bar for login/register or userData/logout (if he logedin)
+ * show all messages (based on user role)
+ * make the design like chats
+
+* register in client if there is errors dont clear the inputs
+* redirect logedIn users to home page for (register and login pages)
+* add return to home btns for (register and login pages)
+
+
+
+
+
+
+***************
